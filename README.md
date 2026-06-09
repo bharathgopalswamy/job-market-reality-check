@@ -213,7 +213,7 @@ Potential enhancements include:
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/job-market-dashboard.git
+git clone https://github.com/bharathgopalswamy/job-market-dashboard.git
 ```
 
 Navigate to the project folder:
@@ -240,4 +240,4 @@ Aspiring Data Analyst | SQL | Python | Power BI | Data Visualization
 
 LinkedIn: [www.linkedin.com/in/bharathgopalsamy](https://www.linkedin.com/in/bharathgopalsamy/)
 
-GitHub: [github.com/bharathgopalswamy]https://github.com/bharathgopalswamy
+GitHub: [github.com/bharathgopalswamy](https://github.com/bharathgopalswamy)
