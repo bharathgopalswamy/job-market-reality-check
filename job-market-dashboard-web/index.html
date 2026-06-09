@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Market Reality Check</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header>
+      <h1>Job Market Reality Check</h1>
+      <p>Analysis of 2,253 Data Analyst job postings</p>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <h2>2,253</h2>
+        <p>Total Job Postings</p>
+      </div>
+      <div class="kpi-card">
+        <h2>60.5%</h2>
+        <p>Jobs Mentioning SQL</p>
+      </div>
+      <div class="kpi-card">
+        <h2>$83.1K</h2>
+        <p>Top Avg Salary Industry</p>
+      </div>
+    </section>
+
+    <section class="chart-grid">
+      <div class="chart-card">
+        <h3>Top Skills for Data Analyst Roles</h3>
+        <canvas id="skillsChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h3>Top Paying Industries</h3>
+        <canvas id="salaryChart"></canvas>
+      </div>
+
+      <div class="chart-card full-width">
+        <h3>Industries with Most Job Postings</h3>
+        <canvas id="jobsChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

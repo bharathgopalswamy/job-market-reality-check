@@ -1,0 +1,158 @@
+{
+  "skills": [
+    {
+      "skill": "SQL",
+      "count": 1363,
+      "percentage": 60.497114957834
+    },
+    {
+      "skill": "Excel",
+      "count": 903,
+      "percentage": 40.07989347536618
+    },
+    {
+      "skill": "Python",
+      "count": 633,
+      "percentage": 28.095872170439414
+    },
+    {
+      "skill": "Tableau",
+      "count": 617,
+      "percentage": 27.385707944962277
+    },
+    {
+      "skill": "Statistics",
+      "count": 559,
+      "percentage": 24.811362627607632
+    },
+    {
+      "skill": "R",
+      "count": 441,
+      "percentage": 19.573901464713718
+    },
+    {
+      "skill": "SAS",
+      "count": 338,
+      "percentage": 15.002219263204616
+    },
+    {
+      "skill": "ETL",
+      "count": 336,
+      "percentage": 14.913448735019974
+    },
+    {
+      "skill": "Data Visualization",
+      "count": 286,
+      "percentage": 12.694185530403908
+    },
+    {
+      "skill": "Power BI",
+      "count": 246,
+      "percentage": 10.918774966711052
+    }
+  ],
+  "salaryIndustries": [
+    {
+      "industry": "Biotech & Pharmaceuticals",
+      "avg_salary": 83.10606060606061,
+      "job_count": 33
+    },
+    {
+      "industry": "Internet",
+      "avg_salary": 79.66153846153846,
+      "job_count": 65
+    },
+    {
+      "industry": "Computer Hardware & Software",
+      "avg_salary": 77.64864864864865,
+      "job_count": 111
+    },
+    {
+      "industry": "Enterprise Software & Network Solutions",
+      "avg_salary": 77.32608695652173,
+      "job_count": 69
+    },
+    {
+      "industry": "Accounting",
+      "avg_salary": 76.2948717948718,
+      "job_count": 39
+    },
+    {
+      "industry": "Staffing & Outsourcing",
+      "avg_salary": 73.23757763975155,
+      "job_count": 323
+    },
+    {
+      "industry": "Health Care Services & Hospitals",
+      "avg_salary": 72.80794701986756,
+      "job_count": 151
+    },
+    {
+      "industry": "Advertising & Marketing",
+      "avg_salary": 72.59803921568627,
+      "job_count": 51
+    },
+    {
+      "industry": "IT Services",
+      "avg_salary": 71.34923076923077,
+      "job_count": 325
+    },
+    {
+      "industry": "Consulting",
+      "avg_salary": 70.990990990991,
+      "job_count": 111
+    }
+  ],
+  "hiringIndustries": [
+    {
+      "industry": "IT Services",
+      "avg_salary": 71.34923076923077,
+      "job_count": 325
+    },
+    {
+      "industry": "Staffing & Outsourcing",
+      "avg_salary": 73.23757763975155,
+      "job_count": 323
+    },
+    {
+      "industry": "Health Care Services & Hospitals",
+      "avg_salary": 72.80794701986756,
+      "job_count": 151
+    },
+    {
+      "industry": "Computer Hardware & Software",
+      "avg_salary": 77.64864864864865,
+      "job_count": 111
+    },
+    {
+      "industry": "Consulting",
+      "avg_salary": 70.990990990991,
+      "job_count": 111
+    },
+    {
+      "industry": "Investment Banking & Asset Management",
+      "avg_salary": 65.57692307692308,
+      "job_count": 78
+    },
+    {
+      "industry": "Enterprise Software & Network Solutions",
+      "avg_salary": 77.32608695652173,
+      "job_count": 69
+    },
+    {
+      "industry": "Internet",
+      "avg_salary": 79.66153846153846,
+      "job_count": 65
+    },
+    {
+      "industry": "Advertising & Marketing",
+      "avg_salary": 72.59803921568627,
+      "job_count": 51
+    },
+    {
+      "industry": "Banks & Credit Unions",
+      "avg_salary": 67.2843137254902,
+      "job_count": 51
+    }
+  ]
+}
